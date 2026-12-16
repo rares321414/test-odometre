@@ -4,7 +4,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 
-@TeleOp(name = "Test Odometre stefan sugatoarea ", group = "Diagnostic")
+@TeleOp(name = "Test Odometre", group = "Diagnostic")
 public class TestOdometruV1 extends LinearOpMode {
 
 // adb connect 192.168.43.1:5555
